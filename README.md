@@ -1,1 +1,1 @@
-# MiniChat-project
+mini-chat-flutter
